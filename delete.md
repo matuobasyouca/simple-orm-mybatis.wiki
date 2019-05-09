@@ -7,6 +7,7 @@ public int delete(String sqlName, Object obj)
 ```
 第一个delete方法是基础方法，与 ```org.apache.ibatis.session.SqlSession.delete(String statement, Object parameter)```完全相同，作为内部的另外方法的底层执行。
 
+
 2.**常规调用方法**
 ```
 public Object deleteEntity(Object entity, String queryFields)
