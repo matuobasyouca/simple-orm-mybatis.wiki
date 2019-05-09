@@ -1,4 +1,4 @@
-- [总览](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/overview)<br/>
+- [总览](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/home)<br/>
 - 操作方法<br/>
   - [新增](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/insert)
   - [修改](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/update)
