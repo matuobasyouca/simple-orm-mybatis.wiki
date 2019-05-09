@@ -1,6 +1,6 @@
-- [总览](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/%E6%80%BB%E8%A7%88)<br/>
+- [总览](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/overview)<br/>
 - 操作方法<br/>
-  - [新增](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/%E6%96%B0%E5%A2%9E%E6%96%B9%E6%B3%95%E8%AF%B4%E6%98%8E)
-  - [修改](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/%E6%96%B0%E5%A2%9E%E6%96%B9%E6%B3%95%E8%AF%B4%E6%98%8E)
-  - [删除](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/%E6%96%B0%E5%A2%9E%E6%96%B9%E6%B3%95%E8%AF%B4%E6%98%8E)
-  - [查询](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/%E6%96%B0%E5%A2%9E%E6%96%B9%E6%B3%95%E8%AF%B4%E6%98%8E)
+  - [新增](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/insert)
+  - [修改](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/update)
+  - [删除](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/delete)
+  - [查询](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/select)
