@@ -1,6 +1,7 @@
 
 ### 增（Insert）
 新增方法全部都以 *insert* 开头，一共有三个方法
+
 1.
 ```
 public int insert(String sqlName, Object obj)
