@@ -4,3 +4,5 @@
   - [修改](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/update)
   - [删除](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/delete)
   - [查询](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/select)
+- 进阶设置<br/>
+  - [条件封装](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/ConditionWrapper)
