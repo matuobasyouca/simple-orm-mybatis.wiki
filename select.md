@@ -28,6 +28,25 @@ public List selectEntities(Object entity, ConditionWrapper conditionWrapper, Str
 2. 条件封装类
 3. 排序字符串
 
-更新实体时，属性可能分为两部分，第一部分是字段和值需要作为查询条件，第二部分是需要更新值的字段。我们将第二个参数（queryFields）拼装为查询条件，剩下的字段作为更新内容，最终形成SQL的delete语句，调用1方法执行删除。
+查询时以传入的entity的自身带值的属性作为查询参数，默认操作符是 **=**。
+比如实体当中有一个属性是 entityName，值为foo，则最终转化的Sql表达式(假设db规范为snake)为  entity_name='foo'。
+但是，当你有不同的条件要求时，就可以单独设置并且传入*conditionWrapper*这个参数了。后面有章节[单独介绍这个参数的用法](https://github.com/matuobasyouca/simple-orm-mybatis/wiki/ConditionWrapper)，这个参数支持 **> < in like**等条件，值可以默认使用对应字段值，也可以外部指定。
+你可以指定排序字符串，例如“entityName desc”
+
+---
+
+4.**常规调用方法**
+```
+public List selectEntities(Object entity)         
+```
+底层调用方法3，第二、第三参数默认为空
+
+---
+
+5.**常规调用方法**
+```
+public List selectEntities(Object entity, String orderBy)         
+```
+底层调用方法3，第二参数默认为空
 
 ---
