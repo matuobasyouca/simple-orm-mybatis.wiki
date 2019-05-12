@@ -24,3 +24,4 @@ baseDao.selectEntities(entity,
  */
 public List selectEntities(Object entity, ConditionWrapper conditionWrapper, String orderBy) 
 ```
+
