@@ -13,3 +13,15 @@ baseDao.selectEntities(entity,
         "id desc"
         );
 ```
+我们也来看下selectEntities的接口方法
+```
+/**
+ * 添加外部条件的简单加载实体对象
+ *
+ * @param entity           待操作实体
+ * @param conditionWrapper 外部封装条件
+ * @param orderBy          排序字段
+ * @return 返回实体列表
+ */
+public List selectEntities(Object entity, ConditionWrapper conditionWrapper, String orderBy) 
+```
