@@ -3,9 +3,8 @@
 
 ConditionWrapper的构造方法必须传入一个实体对象，因为所有的参数都需要基于实体对象的类结构。为了能够方便的使用，所以我们设置成为chained invocation（链式调用）的使用模式。就是方法可以无限的连续下去，我们来看一段实例代码：
 ```
-ConditionWrapper conditionWrapper = new ConditionWrapper(entity);
 baseDao.selectEntities(entity,
-        conditionWrapper
+        new ConditionWrapper(entity)
         .eq("entityName")
         .gt("entityNum", JsqlUtils.convertValueType(3))
         .le("entityIndex",JsqlUtils.convertValueType(9L))
