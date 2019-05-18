@@ -21,15 +21,16 @@
 3. 代码中实体的字段类型使用封装类型而不是基本类型
 原因：基本类型是有默认值存在，而数据库中我们一旦设置字段可空，就会有NULL值存在。所以建议全部使用封装类型。下面附上各种基本类型的默认值
 
-基本类型	默认值
-byte	0
-short	0
-int	0
-long	0L
-float	0.0f
-double	0.0d
-char	‘\u0000’
-boolean	false
+|基本类型|默认值|
+|--|--|
+|byte|	0|
+|short|	0|
+|int|	0|
+|long|	0L|
+|float|	0.0f|
+|double|	0.0d|
+|char|	‘\u0000’|
+|boolean|	false|
 
 ---
 
