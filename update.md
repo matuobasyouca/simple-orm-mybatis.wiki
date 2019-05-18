@@ -1,5 +1,30 @@
 ### 更新（Update）
 更新方法全部以*udpate*开头，一共有五个方法。更新方法特殊的地方在于**空值/Null**的处理，所以增加了参数设置是否更新空值，默认不更新。
+需要预先说明枚举类型 *ValueUpdatePolicy* 更新策略的概念
+
+```
+public enum ValueUpdatePolicy {
+    /**
+     * 不更新空值,不更新NULL
+     */
+    NOT_EMPTY_NOT_NULL,
+
+    /**
+     * 更新空值,不更新NULL
+     */
+    WITH_EMPTY_NOT_NULL,
+
+    /**
+     * 不更新空值,更新NULL
+     */
+    NOT_EMPTY_WITH_NULL,
+
+    /**
+     * 更新空值,更新NULL
+     */
+    WITH_EMPTY_WITH_NULL,
+}
+```
 
 ---
 
@@ -25,12 +50,12 @@ public int updateEntity(Object entity, String queryFields)
 
 3.**常规调用方法**
 ```
-public int updateEntity(Object entity, String queryFields, boolean isSupportBlank)
+public int updateEntity(Object entity, String queryFields, ValueUpdatePolicy valueUpdatePolicy)
 ```
 方法名中带Entity，表名了它实现了针对实体的ORM操作，传入参数有三个：
 1. 单个实体的实例
 2. 作为查询条件的类字段属性
-3. 是否支持空值的更新 为true表示[空值也会更新只有null才不会更新]，false表示[空值跟null都不会更新]
+3. 更新操作时的更新策略枚举类型，这里只针对没有值的栏位
 
 方法2实际也是调用本方法，只是第三个参数默认是true。
 
@@ -50,11 +75,11 @@ public void updateEntities(List<?> entities, String queryFields)
 
 5.**常规调用方法**
 ```
-public void updateEntities(List<?> entities, String queryFields, boolean isSupportBlank) 
+public void updateEntities(List<?> entities, String queryFields, ValueUpdatePolicy valueUpdatePolicy) 
 ```
 方法名中带Entities，表名了它实现了针对实体列表的ORM操作，传入参数有三个：
 1. 单个实体的实例
 2. 作为查询条件的类字段属性
-3. 是否支持空值的更新 为true表示[空值也会更新只有null才不会更新]，false表示[空值跟null都不会更新]
+3. 更新操作时的更新策略枚举类型，这里只针对没有值的栏位
 
 和方法4类似，本方法实际上是调用了方法3
