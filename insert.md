@@ -14,7 +14,7 @@ public int insert(String sqlName, Object obj)
 
 2.**常规单实体插入方法**
 ```
-public Object insertEntity(Object entity)
+public <T> T insertEntity(T entity)
 ```
 方法名中带Entity，表名了它实现了针对实体的ORM操作，传入参数为单个实体的实例，内部使用反射方法直接读取字段以及属性，最终形成SQL的insert语句，调用1方法执行入库。
 如果有自增主键，最终会返回带自增主键的实体，**但是主键名称必须是id**。
@@ -23,7 +23,7 @@ public Object insertEntity(Object entity)
 
 3.**常规实体列表插入方法**
 ```
-public List insertEntities(List<?> entities)
+public <T> List<T> insertEntities(List<T> entities)
 ```
 本方法是批量插入实例的方法，传入参数是实体的实例列表，最终转换出的SQL是```insert into (cols) values (values1),(values2)...(valuesN)```
 如果有自增主键，最终会返回带自增主键的实体列表，**但是主键名称必须是id**。
